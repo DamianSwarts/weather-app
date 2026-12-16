@@ -41,7 +41,7 @@ function fetchWeather(query = "johannesburg") {
       current.textContent = `Current: ${data.days[0].feelslike}℃`;
       max.textContent = `Max: ${data.days[0].feelslikemax}℃`;
 
-      // Optional: Add an emoji indicator based on weather type
+      // Add an emoji indicator based on weather type
       const emoji = document.createElement("p");
       emoji.style.fontSize = "2rem";
 
