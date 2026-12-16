@@ -15,7 +15,7 @@ A sleek, responsive weather application that allows users to search for current 
 
 - HTML/CSS/JavaScript  
 - Visual Crossing API  
-- Optional: Dynamic `import()` logic for weather icons (currently emoji-based)
+- Dynamic `import()` logic for weather icons (currently emoji-based)
 
 ## Setup
 
